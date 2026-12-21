@@ -1,4 +1,5 @@
 ## Hi there 👋
+你好
 
 <!--
 **henry01234666/henry01234666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
