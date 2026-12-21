@@ -4,7 +4,9 @@
 
 ###🌱 正在學習<br>
 -python<br>
--Git<br>
+-Git
+<br>
+
 ###🎯 近期目標<br>
 -完成自己的第一個project<br>
 -參加一次hackathon<br>
